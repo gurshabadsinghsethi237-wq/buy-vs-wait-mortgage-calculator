@@ -1,4 +1,4 @@
-[22:05, 03/12/2026] Gurshabad Singh Sethi: import streamlit as st
+import streamlit as st
 import pandas as pd
 
 st.set_page_config(page_title="Buy Now vs. Wait (2027) Calculator", layout="wide")
